@@ -12,11 +12,25 @@ A collection of five interactive Bash scripts built for the **Learn Bash Scripti
 | `fortune.sh` | Magic 8-Ball style fortune teller that validates questions ending with `?`. | Indexed arrays, functions (`GET_FORTUNE`), `until` loop, regex (`=~`) |
 | `five.sh` | Master script that executes all four programs sequentially. | Script orchestration, executable permissions |
 
-## Usage
+## Prerequisites
 
-Make sure all scripts have execution permissions, then run the main script or any individual program:
+- A **Bash** environment :
+  - **Linux / macOS :** Available natively in your default terminal.
+  - **Windows :** Use **WSL (Ubuntu)** or **Git Bash** (included with Git for Windows). Native `cmd.exe` and PowerShell do not execute `.sh` scripts directly.
+- **Git** installed to clone the repository.
 
-```bash
-chmod +x questionnaire.sh countdown.sh bingo.sh fortune.sh five.sh
-./five.sh
-```
+## Installation
+
+1. **Clone the repository and navigate into the project folder :**
+   ```bash
+   git clone https://github.com/Flogdhooft/Bash-Five-Programs.git
+   cd Bash-Five-Programs
+   ```
+2. **Grant execution permissions to the scripts :**
+   ```bash
+   chmod +x *.sh
+   ```
+3. **Run all four programs sequentially via the master script :**
+   ```bash
+   ./five.sh
+   ```
